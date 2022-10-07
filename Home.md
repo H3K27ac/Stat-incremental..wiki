@@ -1,4 +1,3 @@
-# Home
 ## Finite phase (< 1.79e308)
 ### Layers
 ### Tokens
