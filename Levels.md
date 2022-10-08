@@ -8,7 +8,7 @@ Levels unlock and boost stats
 
 ### Levels : 
 
-Layer level, Token level, Dimension level, Collecting level
+Points Level, Layer level, Token level, Dimension level, Collecting level
 
 Ranks (Resets levels)
 
