@@ -4,4 +4,7 @@ Dimensions works similarly to Antimatter Dimensions
 
 ### Dimensions : 
 
-Dimensions, Extended dimensions, Meta dimensions
+Space Dimensions, Extended dimensions, Meta dimensions
+
+### Game Hub name:
+Space Dimensions
