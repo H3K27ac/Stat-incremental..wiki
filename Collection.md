@@ -6,8 +6,8 @@ Some areas needs to be unlocked
 
 ## Areas :
 
-Plains, Forest, Cave, Deep cave, Ocean
+Plains, Forest, Cave (Sub-Areas: Cave, Coal mine, Iron mine, Gold mine), Ocean
 
 ### Plains : 
 
-Grass, Dirt
+Grass, Dirt, Rock
