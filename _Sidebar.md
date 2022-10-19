@@ -12,4 +12,4 @@ Images
 
 Automate layers (Make it into a function)
 
-Import and do stuff (RIP COMMIT)
+FOR IMPORTING BRANCH:  rewrite HTML, rewrite variable names (RIP COMMIT)
